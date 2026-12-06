@@ -1,0 +1,13 @@
+{
+  "name": "Tinh Linh Rong Online Server",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bullseye",
+  "forwardPorts": [7552],
+  "portsAttributes": {
+    "7552": {
+      "label": "TLR Game + Resource Gateway",
+      "onAutoForward": "Silent",
+      "visibility": "public"
+    }
+  },
+  "postAttachCommand": "bash start_online.sh"
+}
