@@ -9,5 +9,16 @@
       "visibility": "public"
     }
   },
+  "customizations": {
+    "codespaces": {
+      "repositories": {
+        "anhsuyyy/tinh-linh-rong": {
+          "permissions": {
+            "contents": "write"
+          }
+        }
+      }
+    }
+  },
   "postAttachCommand": "bash start_online.sh"
 }
